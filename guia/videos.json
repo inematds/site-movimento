@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "YS5FAsMmn54",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Troque a foto parada do seu site por uma câmera que entra | Site em Movimento #shorts",
+   "data": "2026-12-29",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
    "id": "yHa_19MK1VU",
    "tipo": "explicativo",
    "formato": "16:9",
@@ -9,7 +19,7 @@
    "titulo": "A câmera entra no seu negócio enquanto a pessoa rola o site | Site em Movimento",
    "data": "2026-12-27",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
   }
  ]
 }
